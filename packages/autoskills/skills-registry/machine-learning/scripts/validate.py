@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def validate_config(config_path: str) -> dict:
     """
     Validate skill configuration file.
